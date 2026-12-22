@@ -274,7 +274,7 @@ Provides a high-level view of bike-sharing activity.
 - Weekday distribution
 - Bike-type distribution
 
-![Executive Overview](Dashboard_Screenshots/01_Executive_Overview.png)
+![Executive Overview]("C:\Users\ELCOT\Pictures\Screenshots\Executive overview.png")
 
 ### Page 2 – Rider Behaviour Analysis
 
@@ -287,7 +287,7 @@ Explores differences in usage between member and casual riders.
 - Average ride duration by rider type
 - Monthly rider behaviour
 
-![Rider Behaviour Analysis](Dashboard_Screenshots/02_Rider_Behaviour_Analysis.png)
+![Rider Behaviour Analysis]("C:\Users\ELCOT\Pictures\Screenshots\Rider Behaviour Analysis.png")
 
 ### Page 3 – Station Performance Analysis
 
@@ -300,7 +300,7 @@ Examines activity at starting and ending stations.
 - Rider category by station
 - Station performance comparison
 
-![Station Performance](Dashboard_Screenshots/03_Station_Performance.png)
+![Station Performance]("C:\Users\ELCOT\Pictures\Screenshots\Station performance Analysis.png")
 
 ### Page 4 – Ride Demand & Time Analysis
 
@@ -313,7 +313,7 @@ Analyzes when rides take place and how demand changes over time.
 - Weekday versus weekend demand
 - Day-and-hour demand patterns
 
-![Ride Demand & Time Analysis](Dashboard_Screenshots/04_Ride_Demand_Time_Analysis.png)
+![Ride Demand & Time Analysis]("C:\Users\ELCOT\Pictures\Screenshots\Ride demand & Time analysis.png")
 
 ### Page 5 – Bike & Route Performance
 
@@ -326,7 +326,7 @@ Explores bike usage and route activity.
 - Average ride duration by bike type
 - Route-level comparison
 
-![Bike & Route Performance](Dashboard_Screenshots/05_Bike_Route_Performance.png)
+![Bike & Route Performance]("C:\Users\ELCOT\Pictures\Screenshots\Bike type & Route Analysis.png")
 
 ## 11. Business Questions
 
