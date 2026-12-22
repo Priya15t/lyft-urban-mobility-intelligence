@@ -431,12 +431,13 @@ lyft-urban-mobility-intelligence/
 
 ## 18. Author
 
+## Author
+
 **Priyadharshini T**  
-B.Sc. Artificial Intelligence and Machine Learning
-
-- **GitHub:** [Priya15t](https://github.com/Priya15t)
-- **LinkedIn:** [Priyadharshini T](https://www.linkedin.com/in/priyadharshini-thandapani/)
-
+**Student Code:** AF05363055  
+**Training Organization:** Anudip Foundation  
+**Course:** ANP-D8286 Data and Business Analyst with AI  
+**Project:** Lyft – Urban Mobility Intelligence
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository.
