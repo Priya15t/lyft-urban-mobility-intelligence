@@ -274,7 +274,7 @@ Provides a high-level view of bike-sharing activity.
 - Weekday distribution
 - Bike-type distribution
 
-![Executive Overview]("C:\Users\ELCOT\Pictures\Screenshots\Executive overview.png")
+![Station Performance](<C:/Users/ELCOT/Pictures/Screenshots/Station performance Analysis.png>)
 
 ### Page 2 – Rider Behaviour Analysis
 
