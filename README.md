@@ -274,7 +274,7 @@ Provides a high-level view of bike-sharing activity.
 - Weekday distribution
 - Bike-type distribution
 
-![Station Performance](<C:/Users/ELCOT/Pictures/Screenshots/Station performance Analysis.png>)
+![Station Performance]"D:\Project\Screenshort\Executive overview.png"
 
 ### Page 2 – Rider Behaviour Analysis
 
@@ -430,8 +430,6 @@ lyft-urban-mobility-intelligence/
 - [Power Query Documentation](https://learn.microsoft.com/power-query/)
 
 ## 18. Author
-
-## Author
 
 **Priyadharshini T**  
 **Student Code:** AF05363055  
