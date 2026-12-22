@@ -273,8 +273,7 @@ Provides a high-level view of bike-sharing activity.
 - Rider distribution
 - Weekday distribution
 - Bike-type distribution
-
-![Station Performance](Dashboard_Screenshots/Executive%20overview.png)
+![Executive Overview](./Screenshots/Executive%20overview.png)
 
 ### Page 2 – Rider Behaviour Analysis
 
