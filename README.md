@@ -416,7 +416,7 @@ Provides a high-level summary of bike-sharing performance.
 
 **Dashboard Screenshot**
 
-![Executive Overview](screenshots/executive-overview.png)
+![Executive Overview](screenshort/executive-overview.png)
 
 **KPIs**
 - Total Rides
@@ -438,7 +438,7 @@ Compares how member and casual customers use the service.
 
 **Dashboard Screenshot**
 
-![Rider Behaviour Analysis](screenshots/rider-behaviour.png)
+![Rider Behaviour Analysis](screenshort/rider-behaviour.png)
 
 **Visuals**
 - Rides by Day of Week and Rider Type
@@ -453,7 +453,7 @@ Explores station-level ride activity and demand concentration.
 
 **Dashboard Screenshot**
 
-![Station Performance](screenshots/station-performance.png)
+![Station Performance](screenshort/station-performance.png)
 
 **Visuals**
 - Top 10 Starting Stations
@@ -468,7 +468,7 @@ Examines when customers use the bike-sharing service.
 
 **Dashboard Screenshot**
 
-![Ride Demand and Time Analysis](screenshots/ride-demand-time-analysis.png)
+![Ride Demand and Time Analysis](screenshort/ride-demand-time-analysis.png)
 
 **Visuals**
 - Hourly Ride Distribution
@@ -483,7 +483,7 @@ Explores bicycle usage and frequently travelled routes.
 
 **Dashboard Screenshot**
 
-![Bike Type and Route Performance](screenshots/bike-route-performance.png)
+![Bike Type and Route Performance](screenshort/bike-route-performance.png)
 
 **Visuals**
 - Bike Type Distribution
