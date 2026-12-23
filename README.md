@@ -417,6 +417,7 @@ Provides a high-level summary of bike-sharing performance.
 **Dashboard Screenshot**
 
 ![Executive Overview](screenshots/executive-overview.png)
+
 **KPIs**
 - Total Rides
 - Member Rides
