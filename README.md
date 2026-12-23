@@ -438,7 +438,7 @@ Compares how member and casual customers use the service.
 
 **Dashboard Screenshot**
 
-![Rider Behaviour Analysis](./Screenshort/rider-behaviour.png)
+![Rider Behaviour Analysis](./Screenshort/rider-behaviour.png.png)
 
 **Visuals**
 - Rides by Day of Week and Rider Type
@@ -453,7 +453,7 @@ Explores station-level ride activity and demand concentration.
 
 **Dashboard Screenshot**
 
-![Station Performance](./Screenshort/station-performance.png)
+![Station Performance](./Screenshort/station-performance.png.png)
 
 **Visuals**
 - Top 10 Starting Stations
@@ -468,7 +468,7 @@ Examines when customers use the bike-sharing service.
 
 **Dashboard Screenshot**
 
-![Ride Demand and Time Analysis](./Screenshort/ride-demand-time-analysis.png)
+![Ride Demand and Time Analysis](./Screenshort/ride-demand-time-analysis.png.png)
 
 **Visuals**
 - Hourly Ride Distribution
@@ -483,7 +483,7 @@ Explores bicycle usage and frequently travelled routes.
 
 **Dashboard Screenshot**
 
-![Bike Type and Route Performance](./Screenshort/bike-route-performance.png)
+![Bike Type and Route Analysis](./Screenshort/bike-route-performance.png.png)
 
 **Visuals**
 - Bike Type Distribution
