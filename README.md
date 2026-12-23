@@ -417,7 +417,6 @@ Provides a high-level summary of bike-sharing performance.
 **Dashboard Screenshot**
 
 ![Executive Overview](screenshots/executive-overview.png)
-
 **KPIs**
 - Total Rides
 - Member Rides
@@ -483,7 +482,7 @@ Explores bicycle usage and frequently travelled routes.
 
 **Dashboard Screenshot**
 
-![Bike and Route Performance](screenshots/bike-route-performance.png)
+![Bike Type and Route Performance](screenshots/bike-route-performance.png)
 
 **Visuals**
 - Bike Type Distribution
